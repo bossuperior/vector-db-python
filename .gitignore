@@ -20,7 +20,7 @@ env/
 # ChromaDB persistence directory
 chroma_multimodal_local_dataloader/
 
-# VS Code / IDEs
+# VS Code / Other IDEs
 .vscode/
 .idea/
 *.swp
