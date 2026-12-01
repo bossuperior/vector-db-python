@@ -34,7 +34,7 @@ The project is structured into three progressive Jupyter Notebooks:
    ```bash
    python -m venv .venv
    
-   # Linux/Mac
+   # Linux/Mac OS
    source .venv/bin/activate
    
    # Windows
